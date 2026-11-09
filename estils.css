@@ -124,3 +124,15 @@ nav a:hover {
 footer a {
     color: #2e8b57;
 }
+
+/* ===== S06: ENLACES DEL CONTENIDO ===== */
+main a {
+    color: #2e8b57;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+main a:hover {
+    color: #222;
+    text-decoration: underline;
+}
