@@ -13,7 +13,8 @@
 
 <body class="expediente">
 
-    <header>
+    <header class="cabecera-expediente">
+        <span class="sello-clasificado">EN ANÁLISIS</span>
         <p>LABORATORIO DE EXCUSAS · SOLO PERSONAL AUTORIZADO</p>
 
         <h1>EXPEDIENTE GIT-00</h1>
@@ -50,50 +51,50 @@
                 Esto es lo que hemos podido recoger en el laboratorio.
             </p>
 
-            <figure class="evidencia">
-                <img src="../img/github.jpg" alt="Monitor con un dibujo de ramas de Git donde el último commit está tachado en rojo y una cuadrícula de actividad vacía">
+            <div class="grid-evidencias">
+                <figure class="evidencia">
+                    <img src="../img/github.jpg" alt="Monitor con un dibujo de ramas de Git donde el último commit está tachado en rojo y una cuadrícula de actividad vacía">
 
-                <figcaption>
-                    Evidencia 01 · La pantalla del repositorio. El último commit nunca llegó.
-                </figcaption>
-            </figure>
+                    <figcaption>
+                        Evidencia 01 · La pantalla del repositorio. El último commit nunca llegó.
+                    </figcaption>
+                </figure>
+            </div>
         </section>
 
         <section>
             <h2>Declaraciones</h2>
 
-            <figure class="evidencia">
-                <img src="../img/sospechoso.jpg" alt="Silueta de un estudiante con mochila detrás del cristal de la sala de declaraciones">
+            <div class="grid-evidencias">
+                <figure class="evidencia">
+                    <img src="../img/sospechoso.jpg" alt="Silueta de un estudiante con mochila detrás del cristal de la sala de declaraciones">
 
-                <figcaption>
-                    El alumno: "Yo le di a Commit, lo vi bien claro. Pensaba que con eso ya estaba subido."
-                </figcaption>
-            </figure>
+                    <figcaption>
+                        El alumno: "Yo le di a Commit, lo vi bien claro. Pensaba que con eso ya estaba subido."
+                    </figcaption>
+                </figure>
 
-            <figure class="evidencia">
-                <img src="../img/testigo.jpg" alt="Sala de declaraciones vacía con una silla, un micrófono y un vaso de agua">
+                <figure class="evidencia">
+                    <img src="../img/testigo.jpg" alt="Sala de declaraciones vacía con una silla, un micrófono y un vaso de agua">
 
-                <figcaption>
-                    Los testigos: no se ha presentado nadie a declarar.
-                </figcaption>
-            </figure>
+                    <figcaption>
+                        Los testigos: no se ha presentado nadie a declarar.
+                    </figcaption>
+                </figure>
+            </div>
         </section>
 
-        <section>
+        <section class="veredicto-caso">
             <h2>Veredicto provisional</h2>
 
-            <figure class="evidencia">
-                <img src="../img/veredicto.jpg" alt="Mazo de juez, sello de tinta y carpeta cerrada sobre una mesa">
-
-                <figcaption>
-                    Caso cerrado de momento.
-                </figcaption>
-            </figure>
+            <img class="foto-caso" src="../img/veredicto.jpg" alt="Mazo de juez, sello de tinta y carpeta cerrada sobre una mesa">
 
             <p>
                 Credibilidad: 6/10. Nos lo creemos, porque el commit está en su ordenador.
                 Pero sin push, GitHub no se entera de nada.
             </p>
+
+            <p>Caso cerrado de momento.</p>
         </section>
 
         <p>

@@ -212,3 +212,89 @@ main a:hover {
     object-position: right center;
     z-index: -1;
 }
+
+/* ===== FLEX: PANEL DEL ESTADO DEL SISTEMA ===== */
+.panel-estado {
+    display: flex;
+    gap: 1em;
+    margin: 1em 0;
+}
+
+.dato-estado {
+    flex: 1;
+    background-color: #e8f0ea;
+    border-left: 0.3em solid #2e8b57;
+    padding: 1em;
+    box-sizing: border-box;
+}
+
+.etiqueta {
+    display: block;
+    font-size: 0.85em;
+    font-weight: 700;
+    margin-bottom: 0.3em;
+}
+
+.valor {
+    display: inline-block;
+    background-color: #222;
+    color: ghostwhite;
+    padding: 0.2em 0.6em;
+}
+
+/* ===== GRID: EVIDENCIAS Y DECLARACIONES ===== */
+.grid-evidencias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+}
+
+.grid-evidencias .evidencia {
+    margin: 0;
+}
+
+/* ===== POSITION: SELLO DEL EXPEDIENTE ===== */
+.cabecera-expediente {
+    position: relative;
+}
+
+.sello-clasificado {
+    position: absolute;
+    top: 1em;
+    right: 1em;
+    background-color: #c0392b;
+    color: ghostwhite;
+    padding: 0.4em 0.7em;
+    border: 0.15em dashed ghostwhite;
+    font-weight: 700;
+    transform: rotate(-4deg);
+}
+
+/* ===== POSITION FIXED: AVISO DE LA PORTADA ===== */
+.aviso-sistema {
+    position: fixed;
+    right: 1em;
+    bottom: 1em;
+    background-color: #222;
+    color: ghostwhite;
+    padding: 0.6em 1em;
+    border: 0.15em solid #2e8b57;
+    font-size: 0.85em;
+}
+
+footer {
+    padding-bottom: 4em;
+}
+
+/* ===== FLOAT: FOTO DEL VEREDICTO ===== */
+.foto-caso {
+    width: 12em;
+    float: left;
+    margin-right: 1em;
+    margin-bottom: 0.5em;
+    border: 0.15em solid #2e8b57;
+}
+
+.veredicto-caso {
+    overflow: auto;
+}
