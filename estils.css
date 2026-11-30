@@ -298,3 +298,100 @@ footer {
 .veredicto-caso {
     overflow: auto;
 }
+
+/* ===== FORMULARIO DE REGISTRO ===== */
+.form-excusa {
+    max-width: 45em;
+    margin-top: 1.5em;
+}
+
+.campo {
+    margin-bottom: 1.5em;
+}
+
+.campo > label,
+fieldset > legend {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: 700;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.7em;
+    background-color: #e8f0ea;
+    color: #222;
+    border: 0.12em solid #2e8b57;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 0.2em solid #2e8b57;
+    outline-offset: 0.15em;
+    background-color: white;
+}
+
+fieldset.campo {
+    border: 0.12em solid #2e8b57;
+    padding: 1em;
+}
+
+fieldset.campo label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #2e8b57;
+}
+
+.form-excusa button {
+    padding: 0.8em 1.4em;
+    background-color: #2e8b57;
+    color: white;
+    border: 0.12em solid #2e8b57;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-excusa button:hover {
+    background-color: #222;
+    border-color: #222;
+}
+
+/* ===== PÁGINA DE EXCUSA RECIBIDA ===== */
+.mensaje-confirmacion {
+    max-width: 40em;
+    margin: 4em auto;
+    padding: 2em;
+    background-color: ghostwhite;
+    border: 0.2em solid #2e8b57;
+    text-align: center;
+}
+
+.mensaje-confirmacion .logo {
+    display: block;
+    margin: 0 auto 1em;
+}
+
+.codigo-confirmacion {
+    display: inline-block;
+    background-color: #2e8b57;
+    color: white;
+    padding: 0.4em 0.8em;
+    font-weight: 700;
+}

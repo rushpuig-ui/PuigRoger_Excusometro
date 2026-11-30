@@ -27,6 +27,7 @@
                 <li><a href="#como-funciona">¿Cómo funciona?</a></li>
                 <li><a href="#catalogo">Catálogo de excusas</a></li>
                 <li><a href="#protocolo">Protocolo oficial de análisis</a></li>
+                <li><a href="#registro">Registrar excusa</a></li>
                 <li><a href="#estado">Estado del sistema</a></li>
             </ul>
         </nav>
@@ -158,6 +159,75 @@
                 <li>Comparar con el catálogo de excusas clásicas</li>
                 <li>Preguntar al perro si es verdad que se comió los apuntes</li>
             </ol>
+        </section>
+        <section id="registro">
+            <h2>Registrar una excusa</h2>
+            <p>¿Tienes una excusa nueva? Rellena la ficha y la pasaremos por el Excusómetro.</p>
+            <form class="form-excusa" action="paginas/recibida.html" method="get">
+                <div class="campo">
+                    <label for="nombre">Nombre del alumno</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="50">
+                </div>
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" required placeholder="nombre@ejemplo.com">
+                </div>
+                <div class="campo">
+                    <label for="asignatura">Asignatura afectada</label>
+                    <select id="asignatura" name="asignatura" required>
+                        <option value="">Elige una asignatura</option>
+                        <option value="marcas">Lenguajes de marcas</option>
+                        <option value="sistemas">Sistemas operativos</option>
+                        <option value="redes">Redes</option>
+                        <option value="bbdd">Bases de datos</option>
+                        <option value="otra">Otra</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="fecha">Día de la entrega que no llegó</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <fieldset class="campo">
+                    <legend>¿De quién es la culpa?</legend>
+                    <label>
+                        <input type="radio" name="culpa" value="tecnologia" required>
+                        De la tecnología (wifi, ordenador, GitHub...)
+                    </label>
+                    <label>
+                        <input type="radio" name="culpa" value="animal">
+                        De un animal
+                    </label>
+                    <label>
+                        <input type="radio" name="culpa" value="calendario">
+                        Del calendario
+                    </label>
+                    <label>
+                        <input type="radio" name="culpa" value="universo">
+                        Del universo en general
+                    </label>
+                </fieldset>
+                <div class="campo">
+                    <label for="drama">Nivel de drama</label>
+                    <select id="drama" name="drama" required>
+                        <option value="">Elige un nivel</option>
+                        <option value="bajo">😐 Tranquilo</option>
+                        <option value="medio">😬 Nervioso</option>
+                        <option value="alto">😱 Fin del mundo</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="excusa">Cuéntanos tu excusa</label>
+                    <textarea id="excusa" name="excusa" rows="6" required minlength="20" maxlength="500"
+                        placeholder="Explica qué pasó (entre 20 y 500 caracteres)"></textarea>
+                </div>
+                <div class="campo">
+                    <label>
+                        <input type="checkbox" name="juramento" required>
+                        Juro que lo que he escrito es (más o menos) verdad
+                    </label>
+                </div>
+                <button type="submit">Pasar por el Excusómetro</button>
+            </form>
         </section>
         <section id="estado">
             <h2>Estado del sistema</h2>
