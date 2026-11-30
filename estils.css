@@ -19,9 +19,10 @@ header {
 }
 
 main {
-    max-width: 900px;
+    width: 90%;
+    max-width: 56rem;
     margin: auto;
-    padding: 30px;
+    padding: 2em 0;
 }
 
 section {
@@ -48,11 +49,14 @@ li {
 nav ul {
     list-style: none;
     padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6em 1em;
 }
 
 nav li {
-    display: inline-block;
-    margin: 5px 10px;
+    margin: 0;
 }
 
 nav a {
@@ -394,4 +398,65 @@ input[type="checkbox"] {
     color: white;
     padding: 0.4em 0.8em;
     font-weight: 700;
+}
+
+/* ===== RESPONSIVE ===== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 48rem) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    header {
+        padding: 2em 1em;
+    }
+
+    section {
+        padding: 1em;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .ficha {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .panel-estado {
+        flex-direction: column;
+    }
+
+    .grid-evidencias {
+        grid-template-columns: 1fr;
+    }
+
+    .sello-clasificado {
+        position: static;
+        display: inline-block;
+        margin-bottom: 1em;
+    }
+
+    .foto-caso {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+    }
+
+    .aviso-sistema {
+        left: 1em;
+        right: 1em;
+        text-align: center;
+    }
+
+    .mensaje-confirmacion {
+        margin: 2em auto;
+        padding: 1.5em;
+    }
 }
