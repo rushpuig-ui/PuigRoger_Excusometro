@@ -220,6 +220,7 @@ main a:hover {
 /* ===== FLEX: PANEL DEL ESTADO DEL SISTEMA ===== */
 .panel-estado {
     display: flex;
+    flex-wrap: wrap;
     gap: 1em;
     margin: 1em 0;
 }
@@ -287,7 +288,7 @@ main a:hover {
 }
 
 footer {
-    padding-bottom: 4em;
+    padding-bottom: 3em;
 }
 
 /* ===== FLOAT: FOTO DEL VEREDICTO ===== */
@@ -299,8 +300,35 @@ footer {
     border: 0.15em solid #2e8b57;
 }
 
-.veredicto-caso {
+/* CLEAR: la última frase del veredicto va debajo de la foto */
+.cierre-caso {
+    clear: both;
+    padding-top: 0.5em;
+}
+
+/* ===== SPAN: NIVEL DE CREDIBILIDAD ===== */
+.nivel-credibilidad {
+    display: inline-block;
+    background-color: #c0392b;
+    color: white;
+    padding: 0.2em 0.6em;
+    font-weight: 700;
+}
+
+/* ===== OVERFLOW: REGISTRO INTERNO ===== */
+.registro {
+    height: 7em;
+    padding: 1em;
+    background-color: #222;
+    color: #7fdf9f;
+    font-family: "Courier New", monospace;
+    font-size: 0.9em;
+    border: 0.15em solid #2e8b57;
     overflow: auto;
+}
+
+.registro p {
+    margin: 0 0 0.4em;
 }
 
 /* ===== FORMULARIO DE REGISTRO ===== */
@@ -357,8 +385,8 @@ fieldset.campo label {
     font-weight: normal;
 }
 
-input[type="radio"],
-input[type="checkbox"] {
+input[type="radio"]:checked,
+input[type="checkbox"]:checked {
     accent-color: #2e8b57;
 }
 
@@ -407,6 +435,10 @@ img {
 }
 
 @media (max-width: 48rem) {
+    body {
+        padding-bottom: 5em;
+    }
+
     h1 {
         font-size: 1.8em;
     }
@@ -458,5 +490,20 @@ img {
     .mensaje-confirmacion {
         margin: 2em auto;
         padding: 1.5em;
+    }
+
+    .form-excusa button {
+        width: 100%;
+    }
+}
+
+/* ===== SEGUNDO BREAKPOINT: MÓVIL PEQUEÑO ===== */
+@media (max-width: 30rem) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    section {
+        padding: 0.8em;
     }
 }
